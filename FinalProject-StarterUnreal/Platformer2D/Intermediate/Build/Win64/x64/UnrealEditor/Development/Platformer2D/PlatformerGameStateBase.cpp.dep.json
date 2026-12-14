@@ -1,0 +1,24 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\orou0049\\downloads\\finalproject-starterunreal\\platformer2d\\source\\platformer2d\\platformergamestatebase.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\orou0049\\downloads\\finalproject-starterunreal\\platformer2d\\intermediate\\build\\win64\\x64\\platformer2deditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\orou0049\\downloads\\finalproject-starterunreal\\platformer2d\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\platformer2d\\definitions.platformer2d.h",
+            "c:\\users\\orou0049\\downloads\\finalproject-starterunreal\\platformer2d\\source\\platformer2d\\platformergamestatebase.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamestatebase.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemodebase.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\engine\\serverstatreplicator.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\serverstatreplicator.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamemodebase.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamestatebase.generated.h",
+            "c:\\users\\orou0049\\downloads\\finalproject-starterunreal\\platformer2d\\intermediate\\build\\win64\\unrealeditor\\inc\\platformer2d\\uht\\platformergamestatebase.generated.h",
+            "c:\\users\\orou0049\\downloads\\finalproject-starterunreal\\platformer2d\\source\\platformer2d\\platformer2d.h",
+            "c:\\users\\orou0049\\downloads\\finalproject-starterunreal\\platformer2d\\source\\platformer2d\\gamedataasset.h",
+            "c:\\users\\orou0049\\downloads\\finalproject-starterunreal\\platformer2d\\intermediate\\build\\win64\\unrealeditor\\inc\\platformer2d\\uht\\gamedataasset.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

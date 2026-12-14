@@ -1,0 +1,346 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "Platformer2D/Checkpoint.h"
+#include "Engine/HitResult.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+
+void EmptyLinkFunctionForGeneratedCodeCheckpoint() {}
+
+// ********** Begin Cross Module References ********************************************************
+ENGINE_API UClass* Z_Construct_UClass_AActor();
+ENGINE_API UClass* Z_Construct_UClass_AActor_NoRegister();
+ENGINE_API UClass* Z_Construct_UClass_UBoxComponent_NoRegister();
+ENGINE_API UClass* Z_Construct_UClass_UPrimitiveComponent_NoRegister();
+ENGINE_API UScriptStruct* Z_Construct_UScriptStruct_FHitResult();
+PAPER2D_API UClass* Z_Construct_UClass_UPaperFlipbook_NoRegister();
+PAPER2D_API UClass* Z_Construct_UClass_UPaperFlipbookComponent_NoRegister();
+PLATFORMER2D_API UClass* Z_Construct_UClass_ACheckpoint();
+PLATFORMER2D_API UClass* Z_Construct_UClass_ACheckpoint_NoRegister();
+PLATFORMER2D_API UEnum* Z_Construct_UEnum_Platformer2D_ECheckpointState();
+UPackage* Z_Construct_UPackage__Script_Platformer2D();
+// ********** End Cross Module References **********************************************************
+
+// ********** Begin Enum ECheckpointState **********************************************************
+static FEnumRegistrationInfo Z_Registration_Info_UEnum_ECheckpointState;
+static UEnum* ECheckpointState_StaticEnum()
+{
+	if (!Z_Registration_Info_UEnum_ECheckpointState.OuterSingleton)
+	{
+		Z_Registration_Info_UEnum_ECheckpointState.OuterSingleton = GetStaticEnum(Z_Construct_UEnum_Platformer2D_ECheckpointState, (UObject*)Z_Construct_UPackage__Script_Platformer2D(), TEXT("ECheckpointState"));
+	}
+	return Z_Registration_Info_UEnum_ECheckpointState.OuterSingleton;
+}
+template<> PLATFORMER2D_API UEnum* StaticEnum<ECheckpointState>()
+{
+	return ECheckpointState_StaticEnum();
+}
+struct Z_Construct_UEnum_Platformer2D_ECheckpointState_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Enum_MetaDataParams[] = {
+		{ "Animating.DisplayName", "Animating" },
+		{ "Animating.Name", "ECheckpointState::Animating" },
+		{ "BlueprintType", "true" },
+		{ "Default.DisplayName", "Default" },
+		{ "Default.Name", "ECheckpointState::Default" },
+		{ "Mario.DisplayName", "Mario" },
+		{ "Mario.Name", "ECheckpointState::Mario" },
+		{ "ModuleRelativePath", "Checkpoint.h" },
+		{ "Unknown.DisplayName", "Unknown" },
+		{ "Unknown.Name", "ECheckpointState::Unknown" },
+	};
+#endif // WITH_METADATA
+	static constexpr UECodeGen_Private::FEnumeratorParam Enumerators[] = {
+		{ "ECheckpointState::Unknown", (int64)ECheckpointState::Unknown },
+		{ "ECheckpointState::Default", (int64)ECheckpointState::Default },
+		{ "ECheckpointState::Animating", (int64)ECheckpointState::Animating },
+		{ "ECheckpointState::Mario", (int64)ECheckpointState::Mario },
+	};
+	static const UECodeGen_Private::FEnumParams EnumParams;
+};
+const UECodeGen_Private::FEnumParams Z_Construct_UEnum_Platformer2D_ECheckpointState_Statics::EnumParams = {
+	(UObject*(*)())Z_Construct_UPackage__Script_Platformer2D,
+	nullptr,
+	"ECheckpointState",
+	"ECheckpointState",
+	Z_Construct_UEnum_Platformer2D_ECheckpointState_Statics::Enumerators,
+	RF_Public|RF_Transient|RF_MarkAsNative,
+	UE_ARRAY_COUNT(Z_Construct_UEnum_Platformer2D_ECheckpointState_Statics::Enumerators),
+	EEnumFlags::None,
+	(uint8)UEnum::ECppForm::EnumClass,
+	METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UEnum_Platformer2D_ECheckpointState_Statics::Enum_MetaDataParams), Z_Construct_UEnum_Platformer2D_ECheckpointState_Statics::Enum_MetaDataParams)
+};
+UEnum* Z_Construct_UEnum_Platformer2D_ECheckpointState()
+{
+	if (!Z_Registration_Info_UEnum_ECheckpointState.InnerSingleton)
+	{
+		UECodeGen_Private::ConstructUEnum(Z_Registration_Info_UEnum_ECheckpointState.InnerSingleton, Z_Construct_UEnum_Platformer2D_ECheckpointState_Statics::EnumParams);
+	}
+	return Z_Registration_Info_UEnum_ECheckpointState.InnerSingleton;
+}
+// ********** End Enum ECheckpointState ************************************************************
+
+// ********** Begin Class ACheckpoint Function OnFlipbookFinished **********************************
+struct Z_Construct_UFunction_ACheckpoint_OnFlipbookFinished_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Checkpoint.h" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_ACheckpoint_OnFlipbookFinished_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_ACheckpoint, nullptr, "OnFlipbookFinished", nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00080401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_ACheckpoint_OnFlipbookFinished_Statics::Function_MetaDataParams), Z_Construct_UFunction_ACheckpoint_OnFlipbookFinished_Statics::Function_MetaDataParams)},  };
+UFunction* Z_Construct_UFunction_ACheckpoint_OnFlipbookFinished()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_ACheckpoint_OnFlipbookFinished_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(ACheckpoint::execOnFlipbookFinished)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnFlipbookFinished();
+	P_NATIVE_END;
+}
+// ********** End Class ACheckpoint Function OnFlipbookFinished ************************************
+
+// ********** Begin Class ACheckpoint Function OnOverlapBegan **************************************
+struct Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics
+{
+	struct Checkpoint_eventOnOverlapBegan_Parms
+	{
+		UPrimitiveComponent* OverlapComponent;
+		AActor* OtherActor;
+		UPrimitiveComponent* OtherComp;
+		int32 OtherBodyIndex;
+		bool bFromSweep;
+		FHitResult SweepResult;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Checkpoint.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OverlapComponent_MetaData[] = {
+		{ "EditInline", "true" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OtherComp_MetaData[] = {
+		{ "EditInline", "true" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_SweepResult_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_OverlapComponent;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_OtherActor;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_OtherComp;
+	static const UECodeGen_Private::FIntPropertyParams NewProp_OtherBodyIndex;
+	static void NewProp_bFromSweep_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_bFromSweep;
+	static const UECodeGen_Private::FStructPropertyParams NewProp_SweepResult;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::NewProp_OverlapComponent = { "OverlapComponent", nullptr, (EPropertyFlags)0x0010000000080080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Checkpoint_eventOnOverlapBegan_Parms, OverlapComponent), Z_Construct_UClass_UPrimitiveComponent_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OverlapComponent_MetaData), NewProp_OverlapComponent_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::NewProp_OtherActor = { "OtherActor", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Checkpoint_eventOnOverlapBegan_Parms, OtherActor), Z_Construct_UClass_AActor_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::NewProp_OtherComp = { "OtherComp", nullptr, (EPropertyFlags)0x0010000000080080, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Checkpoint_eventOnOverlapBegan_Parms, OtherComp), Z_Construct_UClass_UPrimitiveComponent_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OtherComp_MetaData), NewProp_OtherComp_MetaData) };
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::NewProp_OtherBodyIndex = { "OtherBodyIndex", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Checkpoint_eventOnOverlapBegan_Parms, OtherBodyIndex), METADATA_PARAMS(0, nullptr) };
+void Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::NewProp_bFromSweep_SetBit(void* Obj)
+{
+	((Checkpoint_eventOnOverlapBegan_Parms*)Obj)->bFromSweep = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::NewProp_bFromSweep = { "bFromSweep", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(Checkpoint_eventOnOverlapBegan_Parms), &Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::NewProp_bFromSweep_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FStructPropertyParams Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::NewProp_SweepResult = { "SweepResult", nullptr, (EPropertyFlags)0x0010008008000182, UECodeGen_Private::EPropertyGenFlags::Struct, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(Checkpoint_eventOnOverlapBegan_Parms, SweepResult), Z_Construct_UScriptStruct_FHitResult, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_SweepResult_MetaData), NewProp_SweepResult_MetaData) }; // 267591329
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::NewProp_OverlapComponent,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::NewProp_OtherActor,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::NewProp_OtherComp,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::NewProp_OtherBodyIndex,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::NewProp_bFromSweep,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::NewProp_SweepResult,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_ACheckpoint, nullptr, "OnOverlapBegan", Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::PropPointers), sizeof(Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::Checkpoint_eventOnOverlapBegan_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00480401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::Function_MetaDataParams), Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::Checkpoint_eventOnOverlapBegan_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_ACheckpoint_OnOverlapBegan()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_ACheckpoint_OnOverlapBegan_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(ACheckpoint::execOnOverlapBegan)
+{
+	P_GET_OBJECT(UPrimitiveComponent,Z_Param_OverlapComponent);
+	P_GET_OBJECT(AActor,Z_Param_OtherActor);
+	P_GET_OBJECT(UPrimitiveComponent,Z_Param_OtherComp);
+	P_GET_PROPERTY(FIntProperty,Z_Param_OtherBodyIndex);
+	P_GET_UBOOL(Z_Param_bFromSweep);
+	P_GET_STRUCT_REF(FHitResult,Z_Param_Out_SweepResult);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OnOverlapBegan(Z_Param_OverlapComponent,Z_Param_OtherActor,Z_Param_OtherComp,Z_Param_OtherBodyIndex,Z_Param_bFromSweep,Z_Param_Out_SweepResult);
+	P_NATIVE_END;
+}
+// ********** End Class ACheckpoint Function OnOverlapBegan ****************************************
+
+// ********** Begin Class ACheckpoint **************************************************************
+void ACheckpoint::StaticRegisterNativesACheckpoint()
+{
+	UClass* Class = ACheckpoint::StaticClass();
+	static const FNameNativePtrPair Funcs[] = {
+		{ "OnFlipbookFinished", &ACheckpoint::execOnFlipbookFinished },
+		{ "OnOverlapBegan", &ACheckpoint::execOnOverlapBegan },
+	};
+	FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
+}
+FClassRegistrationInfo Z_Registration_Info_UClass_ACheckpoint;
+UClass* ACheckpoint::GetPrivateStaticClass()
+{
+	using TClass = ACheckpoint;
+	if (!Z_Registration_Info_UClass_ACheckpoint.InnerSingleton)
+	{
+		GetPrivateStaticClassBody(
+			StaticPackage(),
+			TEXT("Checkpoint"),
+			Z_Registration_Info_UClass_ACheckpoint.InnerSingleton,
+			StaticRegisterNativesACheckpoint,
+			sizeof(TClass),
+			alignof(TClass),
+			TClass::StaticClassFlags,
+			TClass::StaticClassCastFlags(),
+			TClass::StaticConfigName(),
+			(UClass::ClassConstructorType)InternalConstructor<TClass>,
+			(UClass::ClassVTableHelperCtorCallerType)InternalVTableHelperCtorCaller<TClass>,
+			UOBJECT_CPPCLASS_STATICFUNCTIONS_FORCLASS(TClass),
+			&TClass::Super::StaticClass,
+			&TClass::WithinClass::StaticClass
+		);
+	}
+	return Z_Registration_Info_UClass_ACheckpoint.InnerSingleton;
+}
+UClass* Z_Construct_UClass_ACheckpoint_NoRegister()
+{
+	return ACheckpoint::GetPrivateStaticClass();
+}
+struct Z_Construct_UClass_ACheckpoint_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[] = {
+		{ "IncludePath", "Checkpoint.h" },
+		{ "ModuleRelativePath", "Checkpoint.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_BoxComponent_MetaData[] = {
+		{ "Category", "Components" },
+		{ "EditInline", "true" },
+		{ "ModuleRelativePath", "Checkpoint.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_FlipbookComponent_MetaData[] = {
+		{ "Category", "Components" },
+		{ "EditInline", "true" },
+		{ "ModuleRelativePath", "Checkpoint.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_DefaultFlipbook_MetaData[] = {
+		{ "Category", "Flipbooks" },
+		{ "ModuleRelativePath", "Checkpoint.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_AnimatingFlipbook_MetaData[] = {
+		{ "Category", "Flipbooks" },
+		{ "ModuleRelativePath", "Checkpoint.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_MarioFlipbook_MetaData[] = {
+		{ "Category", "Flipbooks" },
+		{ "ModuleRelativePath", "Checkpoint.h" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_BoxComponent;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_FlipbookComponent;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_DefaultFlipbook;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_AnimatingFlipbook;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_MarioFlipbook;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static UObject* (*const DependentSingletons[])();
+	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
+		{ &Z_Construct_UFunction_ACheckpoint_OnFlipbookFinished, "OnFlipbookFinished" }, // 53115310
+		{ &Z_Construct_UFunction_ACheckpoint_OnOverlapBegan, "OnOverlapBegan" }, // 4086122752
+	};
+	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
+	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<ACheckpoint>::IsAbstract,
+	};
+	static const UECodeGen_Private::FClassParams ClassParams;
+};
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ACheckpoint_Statics::NewProp_BoxComponent = { "BoxComponent", nullptr, (EPropertyFlags)0x00100000000a001d, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ACheckpoint, BoxComponent), Z_Construct_UClass_UBoxComponent_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_BoxComponent_MetaData), NewProp_BoxComponent_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ACheckpoint_Statics::NewProp_FlipbookComponent = { "FlipbookComponent", nullptr, (EPropertyFlags)0x00100000000a001d, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ACheckpoint, FlipbookComponent), Z_Construct_UClass_UPaperFlipbookComponent_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_FlipbookComponent_MetaData), NewProp_FlipbookComponent_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ACheckpoint_Statics::NewProp_DefaultFlipbook = { "DefaultFlipbook", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ACheckpoint, DefaultFlipbook), Z_Construct_UClass_UPaperFlipbook_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_DefaultFlipbook_MetaData), NewProp_DefaultFlipbook_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ACheckpoint_Statics::NewProp_AnimatingFlipbook = { "AnimatingFlipbook", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ACheckpoint, AnimatingFlipbook), Z_Construct_UClass_UPaperFlipbook_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_AnimatingFlipbook_MetaData), NewProp_AnimatingFlipbook_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ACheckpoint_Statics::NewProp_MarioFlipbook = { "MarioFlipbook", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ACheckpoint, MarioFlipbook), Z_Construct_UClass_UPaperFlipbook_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_MarioFlipbook_MetaData), NewProp_MarioFlipbook_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_ACheckpoint_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ACheckpoint_Statics::NewProp_BoxComponent,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ACheckpoint_Statics::NewProp_FlipbookComponent,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ACheckpoint_Statics::NewProp_DefaultFlipbook,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ACheckpoint_Statics::NewProp_AnimatingFlipbook,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ACheckpoint_Statics::NewProp_MarioFlipbook,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_ACheckpoint_Statics::PropPointers) < 2048);
+UObject* (*const Z_Construct_UClass_ACheckpoint_Statics::DependentSingletons[])() = {
+	(UObject* (*)())Z_Construct_UClass_AActor,
+	(UObject* (*)())Z_Construct_UPackage__Script_Platformer2D,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_ACheckpoint_Statics::DependentSingletons) < 16);
+const UECodeGen_Private::FClassParams Z_Construct_UClass_ACheckpoint_Statics::ClassParams = {
+	&ACheckpoint::StaticClass,
+	"Engine",
+	&StaticCppClassTypeInfo,
+	DependentSingletons,
+	FuncInfo,
+	Z_Construct_UClass_ACheckpoint_Statics::PropPointers,
+	nullptr,
+	UE_ARRAY_COUNT(DependentSingletons),
+	UE_ARRAY_COUNT(FuncInfo),
+	UE_ARRAY_COUNT(Z_Construct_UClass_ACheckpoint_Statics::PropPointers),
+	0,
+	0x009001A4u,
+	METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_ACheckpoint_Statics::Class_MetaDataParams), Z_Construct_UClass_ACheckpoint_Statics::Class_MetaDataParams)
+};
+UClass* Z_Construct_UClass_ACheckpoint()
+{
+	if (!Z_Registration_Info_UClass_ACheckpoint.OuterSingleton)
+	{
+		UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_ACheckpoint.OuterSingleton, Z_Construct_UClass_ACheckpoint_Statics::ClassParams);
+	}
+	return Z_Registration_Info_UClass_ACheckpoint.OuterSingleton;
+}
+DEFINE_VTABLE_PTR_HELPER_CTOR(ACheckpoint);
+ACheckpoint::~ACheckpoint() {}
+// ********** End Class ACheckpoint ****************************************************************
+
+// ********** Begin Registration *******************************************************************
+struct Z_CompiledInDeferFile_FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h__Script_Platformer2D_Statics
+{
+	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
+		{ ECheckpointState_StaticEnum, TEXT("ECheckpointState"), &Z_Registration_Info_UEnum_ECheckpointState, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 3192385510U) },
+	};
+	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
+		{ Z_Construct_UClass_ACheckpoint, ACheckpoint::StaticClass, TEXT("ACheckpoint"), &Z_Registration_Info_UClass_ACheckpoint, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ACheckpoint), 697914572U) },
+	};
+};
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h__Script_Platformer2D_516618973(TEXT("/Script/Platformer2D"),
+	Z_CompiledInDeferFile_FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h__Script_Platformer2D_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h__Script_Platformer2D_Statics::ClassInfo),
+	nullptr, 0,
+	Z_CompiledInDeferFile_FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h__Script_Platformer2D_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h__Script_Platformer2D_Statics::EnumInfo));
+// ********** End Registration *********************************************************************
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

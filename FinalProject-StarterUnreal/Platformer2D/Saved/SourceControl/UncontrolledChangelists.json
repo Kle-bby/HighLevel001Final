@@ -1,0 +1,13 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/orou0049/Downloads/FinalProject-StarterUnreal/Platformer2D/Content/Tilemaps/FortressTiles_TileMap.uasset",
+				"C:/Users/orou0049/Downloads/FinalProject-StarterUnreal/Platformer2D/Content/Levels/FortressLevel.umap"
+			]
+		}
+	]
+}
