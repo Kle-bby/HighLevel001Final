@@ -41,11 +41,17 @@ struct Z_Construct_UEnum_Platformer2D_EEnemyType_Statics
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Enum_MetaDataParams[] = {
 		{ "BlueprintType", "true" },
+		{ "BoomBoom.DisplayName", "BoomBoom" },
+		{ "BoomBoom.Name", "EEnemyType::BoomBoom" },
+		{ "DryBones.DisplayName", "DryBones" },
+		{ "DryBones.Name", "EEnemyType::DryBones" },
 		{ "Goomba.DisplayName", "Goomba" },
 		{ "Goomba.Name", "EEnemyType::Goomba" },
 		{ "ModuleRelativePath", "Enemy.h" },
 		{ "PiranhaPlant.DisplayName", "PiranhaPlant" },
 		{ "PiranhaPlant.Name", "EEnemyType::PiranhaPlant" },
+		{ "Thwomp.DisplayName", "Thwomp" },
+		{ "Thwomp.Name", "EEnemyType::Thwomp" },
 		{ "Unknown.DisplayName", "Unknown" },
 		{ "Unknown.Name", "EEnemyType::Unknown" },
 	};
@@ -54,6 +60,9 @@ struct Z_Construct_UEnum_Platformer2D_EEnemyType_Statics
 		{ "EEnemyType::Unknown", (int64)EEnemyType::Unknown },
 		{ "EEnemyType::PiranhaPlant", (int64)EEnemyType::PiranhaPlant },
 		{ "EEnemyType::Goomba", (int64)EEnemyType::Goomba },
+		{ "EEnemyType::DryBones", (int64)EEnemyType::DryBones },
+		{ "EEnemyType::Thwomp", (int64)EEnemyType::Thwomp },
+		{ "EEnemyType::BoomBoom", (int64)EEnemyType::BoomBoom },
 	};
 	static const UECodeGen_Private::FEnumParams EnumParams;
 };
@@ -186,19 +195,19 @@ AEnemy::~AEnemy() {}
 // ********** End Class AEnemy *********************************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Enemy_h__Script_Platformer2D_Statics
+struct Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Enemy_h__Script_Platformer2D_Statics
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
-		{ EEnemyType_StaticEnum, TEXT("EEnemyType"), &Z_Registration_Info_UEnum_EEnemyType, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 1434087438U) },
+		{ EEnemyType_StaticEnum, TEXT("EEnemyType"), &Z_Registration_Info_UEnum_EEnemyType, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 2675209242U) },
 	};
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
 		{ Z_Construct_UClass_AEnemy, AEnemy::StaticClass, TEXT("AEnemy"), &Z_Registration_Info_UClass_AEnemy, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(AEnemy), 2729898744U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Enemy_h__Script_Platformer2D_946392458(TEXT("/Script/Platformer2D"),
-	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Enemy_h__Script_Platformer2D_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Enemy_h__Script_Platformer2D_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Enemy_h__Script_Platformer2D_982436378(TEXT("/Script/Platformer2D"),
+	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Enemy_h__Script_Platformer2D_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Enemy_h__Script_Platformer2D_Statics::ClassInfo),
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Enemy_h__Script_Platformer2D_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Enemy_h__Script_Platformer2D_Statics::EnumInfo));
+	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Enemy_h__Script_Platformer2D_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Enemy_h__Script_Platformer2D_Statics::EnumInfo));
 // ********** End Registration *********************************************************************
 
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

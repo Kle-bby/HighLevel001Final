@@ -140,6 +140,10 @@ struct Z_Construct_UClass_APlatformerGameModeBase_Statics
 		{ "Category", "Templates" },
 		{ "ModuleRelativePath", "PlatformerGameModeBase.h" },
 	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_GameOverTemplate_MetaData[] = {
+		{ "Category", "Templates" },
+		{ "ModuleRelativePath", "PlatformerGameModeBase.h" },
+	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_MarioTransformTemplate_MetaData[] = {
 		{ "Category", "Templates" },
 		{ "ModuleRelativePath", "PlatformerGameModeBase.h" },
@@ -160,6 +164,7 @@ struct Z_Construct_UClass_APlatformerGameModeBase_Statics
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FObjectPropertyParams NewProp_DataAsset;
 	static const UECodeGen_Private::FClassPropertyParams NewProp_DeadMarioTemplate;
+	static const UECodeGen_Private::FClassPropertyParams NewProp_GameOverTemplate;
 	static const UECodeGen_Private::FClassPropertyParams NewProp_MarioTransformTemplate;
 	static const UECodeGen_Private::FClassPropertyParams NewProp_CameraTemplate;
 	static const UECodeGen_Private::FObjectPropertyParams NewProp_Camera;
@@ -174,6 +179,7 @@ struct Z_Construct_UClass_APlatformerGameModeBase_Statics
 };
 const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_APlatformerGameModeBase_Statics::NewProp_DataAsset = { "DataAsset", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(APlatformerGameModeBase, DataAsset), Z_Construct_UClass_UGameDataAsset_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_DataAsset_MetaData), NewProp_DataAsset_MetaData) };
 const UECodeGen_Private::FClassPropertyParams Z_Construct_UClass_APlatformerGameModeBase_Statics::NewProp_DeadMarioTemplate = { "DeadMarioTemplate", nullptr, (EPropertyFlags)0x0014000000000001, UECodeGen_Private::EPropertyGenFlags::Class, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(APlatformerGameModeBase, DeadMarioTemplate), Z_Construct_UClass_UClass, Z_Construct_UClass_ADeadMario_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_DeadMarioTemplate_MetaData), NewProp_DeadMarioTemplate_MetaData) };
+const UECodeGen_Private::FClassPropertyParams Z_Construct_UClass_APlatformerGameModeBase_Statics::NewProp_GameOverTemplate = { "GameOverTemplate", nullptr, (EPropertyFlags)0x0014000000000001, UECodeGen_Private::EPropertyGenFlags::Class, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(APlatformerGameModeBase, GameOverTemplate), Z_Construct_UClass_UClass, Z_Construct_UClass_ADeadMario_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_GameOverTemplate_MetaData), NewProp_GameOverTemplate_MetaData) };
 const UECodeGen_Private::FClassPropertyParams Z_Construct_UClass_APlatformerGameModeBase_Statics::NewProp_MarioTransformTemplate = { "MarioTransformTemplate", nullptr, (EPropertyFlags)0x0014000000010015, UECodeGen_Private::EPropertyGenFlags::Class, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(APlatformerGameModeBase, MarioTransformTemplate), Z_Construct_UClass_UClass, Z_Construct_UClass_AMarioTransform_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_MarioTransformTemplate_MetaData), NewProp_MarioTransformTemplate_MetaData) };
 const UECodeGen_Private::FClassPropertyParams Z_Construct_UClass_APlatformerGameModeBase_Statics::NewProp_CameraTemplate = { "CameraTemplate", nullptr, (EPropertyFlags)0x0014000000000001, UECodeGen_Private::EPropertyGenFlags::Class, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(APlatformerGameModeBase, CameraTemplate), Z_Construct_UClass_UClass, Z_Construct_UClass_AMarioCamera_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CameraTemplate_MetaData), NewProp_CameraTemplate_MetaData) };
 const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_APlatformerGameModeBase_Statics::NewProp_Camera = { "Camera", nullptr, (EPropertyFlags)0x0040000000000000, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(APlatformerGameModeBase, Camera), Z_Construct_UClass_AMarioCamera_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Camera_MetaData), NewProp_Camera_MetaData) };
@@ -182,6 +188,7 @@ const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_APlatformerGam
 const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_APlatformerGameModeBase_Statics::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_APlatformerGameModeBase_Statics::NewProp_DataAsset,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_APlatformerGameModeBase_Statics::NewProp_DeadMarioTemplate,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_APlatformerGameModeBase_Statics::NewProp_GameOverTemplate,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_APlatformerGameModeBase_Statics::NewProp_MarioTransformTemplate,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_APlatformerGameModeBase_Statics::NewProp_CameraTemplate,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_APlatformerGameModeBase_Statics::NewProp_Camera,
@@ -222,19 +229,19 @@ APlatformerGameModeBase::~APlatformerGameModeBase() {}
 // ********** End Class APlatformerGameModeBase ****************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameModeBase_h__Script_Platformer2D_Statics
+struct Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameModeBase_h__Script_Platformer2D_Statics
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
 		{ EGameState_StaticEnum, TEXT("EGameState"), &Z_Registration_Info_UEnum_EGameState, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 1144615520U) },
 	};
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_APlatformerGameModeBase, APlatformerGameModeBase::StaticClass, TEXT("APlatformerGameModeBase"), &Z_Registration_Info_UClass_APlatformerGameModeBase, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(APlatformerGameModeBase), 1165854721U) },
+		{ Z_Construct_UClass_APlatformerGameModeBase, APlatformerGameModeBase::StaticClass, TEXT("APlatformerGameModeBase"), &Z_Registration_Info_UClass_APlatformerGameModeBase, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(APlatformerGameModeBase), 132028884U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameModeBase_h__Script_Platformer2D_2760130876(TEXT("/Script/Platformer2D"),
-	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameModeBase_h__Script_Platformer2D_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameModeBase_h__Script_Platformer2D_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameModeBase_h__Script_Platformer2D_196392476(TEXT("/Script/Platformer2D"),
+	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameModeBase_h__Script_Platformer2D_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameModeBase_h__Script_Platformer2D_Statics::ClassInfo),
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameModeBase_h__Script_Platformer2D_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameModeBase_h__Script_Platformer2D_Statics::EnumInfo));
+	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameModeBase_h__Script_Platformer2D_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameModeBase_h__Script_Platformer2D_Statics::EnumInfo));
 // ********** End Registration *********************************************************************
 
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

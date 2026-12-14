@@ -26,6 +26,7 @@ PLATFORMER2D_API UClass* Z_Construct_UClass_AItemBox();
 PLATFORMER2D_API UClass* Z_Construct_UClass_AItemBox_NoRegister();
 PLATFORMER2D_API UClass* Z_Construct_UClass_AItemBoxCoin_NoRegister();
 PLATFORMER2D_API UClass* Z_Construct_UClass_AMushroomPickup_NoRegister();
+PLATFORMER2D_API UClass* Z_Construct_UClass_AOneUpMushroomPickup_NoRegister();
 PLATFORMER2D_API UClass* Z_Construct_UClass_UPickupDataAsset_NoRegister();
 PLATFORMER2D_API UEnum* Z_Construct_UEnum_Platformer2D_EItemBoxContents();
 PLATFORMER2D_API UEnum* Z_Construct_UEnum_Platformer2D_EItemBoxState();
@@ -126,10 +127,13 @@ struct Z_Construct_UEnum_Platformer2D_EItemBoxContents_Statics
 		{ "ModuleRelativePath", "ItemBox.h" },
 		{ "Mushroom.DisplayName", "Mushroom" },
 		{ "Mushroom.Name", "EItemBoxContents::Mushroom" },
+		{ "OneUp.DisplayName", "OneUp" },
+		{ "OneUp.Name", "EItemBoxContents::OneUp" },
 	};
 #endif // WITH_METADATA
 	static constexpr UECodeGen_Private::FEnumeratorParam Enumerators[] = {
 		{ "EItemBoxContents::Mushroom", (int64)EItemBoxContents::Mushroom },
+		{ "EItemBoxContents::OneUp", (int64)EItemBoxContents::OneUp },
 		{ "EItemBoxContents::Coin1", (int64)EItemBoxContents::Coin1 },
 		{ "EItemBoxContents::Coin5", (int64)EItemBoxContents::Coin5 },
 		{ "EItemBoxContents::Coin10", (int64)EItemBoxContents::Coin10 },
@@ -304,6 +308,10 @@ struct Z_Construct_UClass_AItemBox_Statics
 		{ "Category", "Templates" },
 		{ "ModuleRelativePath", "ItemBox.h" },
 	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_OneUpPickupTemplate_MetaData[] = {
+		{ "Category", "Templates" },
+		{ "ModuleRelativePath", "ItemBox.h" },
+	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ItemBoxCoinTemplate_MetaData[] = {
 		{ "Category", "Templates" },
 		{ "ModuleRelativePath", "ItemBox.h" },
@@ -317,6 +325,7 @@ struct Z_Construct_UClass_AItemBox_Statics
 	static const UECodeGen_Private::FBytePropertyParams NewProp_Contents_Underlying;
 	static const UECodeGen_Private::FEnumPropertyParams NewProp_Contents;
 	static const UECodeGen_Private::FClassPropertyParams NewProp_MushroomPickupTemplate;
+	static const UECodeGen_Private::FClassPropertyParams NewProp_OneUpPickupTemplate;
 	static const UECodeGen_Private::FClassPropertyParams NewProp_ItemBoxCoinTemplate;
 	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 	static UObject* (*const DependentSingletons[])();
@@ -335,8 +344,9 @@ const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_AItemBox_Stati
 const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_AItemBox_Statics::NewProp_ActiveFlipbook = { "ActiveFlipbook", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(AItemBox, ActiveFlipbook), Z_Construct_UClass_UPaperFlipbook_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ActiveFlipbook_MetaData), NewProp_ActiveFlipbook_MetaData) };
 const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_AItemBox_Statics::NewProp_InactiveFlipbook = { "InactiveFlipbook", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(AItemBox, InactiveFlipbook), Z_Construct_UClass_UPaperFlipbook_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_InactiveFlipbook_MetaData), NewProp_InactiveFlipbook_MetaData) };
 const UECodeGen_Private::FBytePropertyParams Z_Construct_UClass_AItemBox_Statics::NewProp_Contents_Underlying = { "UnderlyingType", nullptr, (EPropertyFlags)0x0000000000000000, UECodeGen_Private::EPropertyGenFlags::Byte, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, nullptr, METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_AItemBox_Statics::NewProp_Contents = { "Contents", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(AItemBox, Contents), Z_Construct_UEnum_Platformer2D_EItemBoxContents, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Contents_MetaData), NewProp_Contents_MetaData) }; // 131004962
+const UECodeGen_Private::FEnumPropertyParams Z_Construct_UClass_AItemBox_Statics::NewProp_Contents = { "Contents", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Enum, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(AItemBox, Contents), Z_Construct_UEnum_Platformer2D_EItemBoxContents, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Contents_MetaData), NewProp_Contents_MetaData) }; // 4168859480
 const UECodeGen_Private::FClassPropertyParams Z_Construct_UClass_AItemBox_Statics::NewProp_MushroomPickupTemplate = { "MushroomPickupTemplate", nullptr, (EPropertyFlags)0x0014000000000001, UECodeGen_Private::EPropertyGenFlags::Class, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(AItemBox, MushroomPickupTemplate), Z_Construct_UClass_UClass, Z_Construct_UClass_AMushroomPickup_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_MushroomPickupTemplate_MetaData), NewProp_MushroomPickupTemplate_MetaData) };
+const UECodeGen_Private::FClassPropertyParams Z_Construct_UClass_AItemBox_Statics::NewProp_OneUpPickupTemplate = { "OneUpPickupTemplate", nullptr, (EPropertyFlags)0x0014000000000001, UECodeGen_Private::EPropertyGenFlags::Class, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(AItemBox, OneUpPickupTemplate), Z_Construct_UClass_UClass, Z_Construct_UClass_AOneUpMushroomPickup_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_OneUpPickupTemplate_MetaData), NewProp_OneUpPickupTemplate_MetaData) };
 const UECodeGen_Private::FClassPropertyParams Z_Construct_UClass_AItemBox_Statics::NewProp_ItemBoxCoinTemplate = { "ItemBoxCoinTemplate", nullptr, (EPropertyFlags)0x0014000000000001, UECodeGen_Private::EPropertyGenFlags::Class, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(AItemBox, ItemBoxCoinTemplate), Z_Construct_UClass_UClass, Z_Construct_UClass_AItemBoxCoin_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ItemBoxCoinTemplate_MetaData), NewProp_ItemBoxCoinTemplate_MetaData) };
 const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_AItemBox_Statics::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_AItemBox_Statics::NewProp_BoxComponent,
@@ -347,6 +357,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_AItemBox_
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_AItemBox_Statics::NewProp_Contents_Underlying,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_AItemBox_Statics::NewProp_Contents,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_AItemBox_Statics::NewProp_MushroomPickupTemplate,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_AItemBox_Statics::NewProp_OneUpPickupTemplate,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_AItemBox_Statics::NewProp_ItemBoxCoinTemplate,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_AItemBox_Statics::PropPointers) < 2048);
@@ -383,20 +394,20 @@ AItemBox::~AItemBox() {}
 // ********** End Class AItemBox *******************************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_ItemBox_h__Script_Platformer2D_Statics
+struct Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_ItemBox_h__Script_Platformer2D_Statics
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
 		{ EItemBoxState_StaticEnum, TEXT("EItemBoxState"), &Z_Registration_Info_UEnum_EItemBoxState, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 2698768517U) },
-		{ EItemBoxContents_StaticEnum, TEXT("EItemBoxContents"), &Z_Registration_Info_UEnum_EItemBoxContents, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 131004962U) },
+		{ EItemBoxContents_StaticEnum, TEXT("EItemBoxContents"), &Z_Registration_Info_UEnum_EItemBoxContents, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 4168859480U) },
 	};
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_AItemBox, AItemBox::StaticClass, TEXT("AItemBox"), &Z_Registration_Info_UClass_AItemBox, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(AItemBox), 3469923631U) },
+		{ Z_Construct_UClass_AItemBox, AItemBox::StaticClass, TEXT("AItemBox"), &Z_Registration_Info_UClass_AItemBox, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(AItemBox), 3918466287U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_ItemBox_h__Script_Platformer2D_2117100641(TEXT("/Script/Platformer2D"),
-	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_ItemBox_h__Script_Platformer2D_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_ItemBox_h__Script_Platformer2D_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_ItemBox_h__Script_Platformer2D_3128122940(TEXT("/Script/Platformer2D"),
+	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_ItemBox_h__Script_Platformer2D_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_ItemBox_h__Script_Platformer2D_Statics::ClassInfo),
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_ItemBox_h__Script_Platformer2D_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_ItemBox_h__Script_Platformer2D_Statics::EnumInfo));
+	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_ItemBox_h__Script_Platformer2D_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_ItemBox_h__Script_Platformer2D_Statics::EnumInfo));
 // ********** End Registration *********************************************************************
 
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

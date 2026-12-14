@@ -9,6 +9,7 @@
 #include "PlatformerGameModeBase.h"
 #include "GameDataAsset.h"
 #include "PiranhaPlant.h"
+#include "Thwomp.h"
 #include "Door.h"
 #include "PaperFlipbook.h"
 #include "PaperFlipbookComponent.h"
@@ -475,6 +476,14 @@ void AMarioCharacter::OnOverlapBegan(UPrimitiveComponent* OverlapComponent, AAct
 				HandleDamage();
 			}
 		}
+		if (OtherActor->ActorHasTag("Thwomp"))
+		{
+			AThwomp* thwomp = Cast<AThwomp>(OtherActor);
+			if (thwomp != nullptr && thwomp->GetState() != EThwompState::Hiding)
+			{
+				HandleDamage();
+			}
+		}
 	}
 	else if (OtherActor->ActorHasTag("Pickup"))
 	{
@@ -483,6 +492,13 @@ void AMarioCharacter::OnOverlapBegan(UPrimitiveComponent* OverlapComponent, AAct
 			if (PlayerState != nullptr && PlayerState->Form == EMarioForm::Small)
 			{
 				ApplyTransformChange(EMarioForm::Super);
+			}
+		}
+		else if (OtherActor->ActorHasTag("1UpPickup"))
+		{
+			if (PlayerState != nullptr)
+			{
+				PlayerState->Lives++;
 			}
 		}
 		else if (OtherActor->ActorHasTag("CoinPickup"))
@@ -499,6 +515,10 @@ void AMarioCharacter::OnOverlapBegan(UPrimitiveComponent* OverlapComponent, AAct
 	else if (OtherActor->ActorHasTag("Door"))
 	{
 		CurrentDoor = Cast<ADoor>(OtherActor);
+	}
+	else if (OtherActor->ActorHasTag("Lava"))
+	{
+		HandleDamage(true);
 	}
 }
 

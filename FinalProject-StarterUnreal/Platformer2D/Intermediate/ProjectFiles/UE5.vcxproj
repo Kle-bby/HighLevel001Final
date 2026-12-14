@@ -11,7 +11,7 @@
     </ProjectConfiguration>
   </ItemGroup>
   <PropertyGroup Label="Globals">
-    <ProjectGuid>{1A09E199-9FCA-3979-BEA4-E6790E51D8D5}</ProjectGuid>
+    <ProjectGuid>{AD16D44B-451C-3B0B-9390-16A05F60DF3E}</ProjectGuid>
     <RootNamespace>UE5</RootNamespace>
   </PropertyGroup>
   <Import Project="UECommon.props" />

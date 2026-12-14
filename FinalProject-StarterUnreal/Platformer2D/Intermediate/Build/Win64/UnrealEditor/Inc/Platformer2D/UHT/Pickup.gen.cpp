@@ -47,6 +47,8 @@ struct Z_Construct_UEnum_Platformer2D_EPickupType_Statics
 		{ "ModuleRelativePath", "Pickup.h" },
 		{ "Mushroom.DisplayName", "Mushroom" },
 		{ "Mushroom.Name", "EPickupType::Mushroom" },
+		{ "OneUp.DisplayName", "OneUp" },
+		{ "OneUp.Name", "EPickupType::OneUp" },
 		{ "Unknown.DisplayName", "Unknown" },
 		{ "Unknown.Name", "EPickupType::Unknown" },
 	};
@@ -55,6 +57,7 @@ struct Z_Construct_UEnum_Platformer2D_EPickupType_Statics
 		{ "EPickupType::Unknown", (int64)EPickupType::Unknown },
 		{ "EPickupType::Mushroom", (int64)EPickupType::Mushroom },
 		{ "EPickupType::Coin", (int64)EPickupType::Coin },
+		{ "EPickupType::OneUp", (int64)EPickupType::OneUp },
 	};
 	static const UECodeGen_Private::FEnumParams EnumParams;
 };
@@ -244,20 +247,20 @@ APickup::~APickup() {}
 // ********** End Class APickup ********************************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Pickup_h__Script_Platformer2D_Statics
+struct Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Pickup_h__Script_Platformer2D_Statics
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
-		{ EPickupType_StaticEnum, TEXT("EPickupType"), &Z_Registration_Info_UEnum_EPickupType, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 693801512U) },
+		{ EPickupType_StaticEnum, TEXT("EPickupType"), &Z_Registration_Info_UEnum_EPickupType, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 1915963648U) },
 		{ EPickupState_StaticEnum, TEXT("EPickupState"), &Z_Registration_Info_UEnum_EPickupState, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 705100635U) },
 	};
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
 		{ Z_Construct_UClass_APickup, APickup::StaticClass, TEXT("APickup"), &Z_Registration_Info_UClass_APickup, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(APickup), 3216150308U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Pickup_h__Script_Platformer2D_3314330612(TEXT("/Script/Platformer2D"),
-	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Pickup_h__Script_Platformer2D_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Pickup_h__Script_Platformer2D_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Pickup_h__Script_Platformer2D_2962327043(TEXT("/Script/Platformer2D"),
+	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Pickup_h__Script_Platformer2D_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Pickup_h__Script_Platformer2D_Statics::ClassInfo),
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Pickup_h__Script_Platformer2D_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Pickup_h__Script_Platformer2D_Statics::EnumInfo));
+	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Pickup_h__Script_Platformer2D_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Pickup_h__Script_Platformer2D_Statics::EnumInfo));
 // ********** End Registration *********************************************************************
 
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

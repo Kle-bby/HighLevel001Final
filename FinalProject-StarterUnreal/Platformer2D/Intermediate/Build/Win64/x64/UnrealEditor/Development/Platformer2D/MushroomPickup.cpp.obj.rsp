@@ -1,12 +1,12 @@
-"C:/Users/orou0049/Documents/GitHub/HighLevel001Final/FinalProject-StarterUnreal/Platformer2D/Source/Platformer2D/MushroomPickup.cpp"
-@"C:/Users/orou0049/Documents/GitHub/HighLevel001Final/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/UnrealEditor/Development/Platformer2D/Platformer2D.Shared.rsp"
-/FI"C:/Users/orou0049/Documents/GitHub/HighLevel001Final/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/Platformer2DEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h"
-/FI"C:/Users/orou0049/Documents/GitHub/HighLevel001Final/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/UnrealEditor/Development/Platformer2D/Definitions.Platformer2D.h"
-/Yu"C:/Users/orou0049/Documents/GitHub/HighLevel001Final/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/Platformer2DEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h"
-/Fp"C:/Users/orou0049/Documents/GitHub/HighLevel001Final/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/Platformer2DEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.pch"
-/Fo"C:/Users/orou0049/Documents/GitHub/HighLevel001Final/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/UnrealEditor/Development/Platformer2D/MushroomPickup.cpp.obj"
-/experimental:log "C:/Users/orou0049/Documents/GitHub/HighLevel001Final/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/UnrealEditor/Development/Platformer2D/MushroomPickup.cpp.sarif"
-/sourceDependencies "C:/Users/orou0049/Documents/GitHub/HighLevel001Final/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/UnrealEditor/Development/Platformer2D/MushroomPickup.cpp.dep.json"
+"C:/Users/orou0049/Documents/GitHub/FinalAssignment-Unreal/FinalProject-StarterUnreal/Platformer2D/Source/Platformer2D/MushroomPickup.cpp"
+@"C:/Users/orou0049/Documents/GitHub/FinalAssignment-Unreal/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/UnrealEditor/Development/Platformer2D/Platformer2D.Shared.rsp"
+/FI"C:/Users/orou0049/Documents/GitHub/FinalAssignment-Unreal/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/Platformer2DEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h"
+/FI"C:/Users/orou0049/Documents/GitHub/FinalAssignment-Unreal/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/UnrealEditor/Development/Platformer2D/Definitions.Platformer2D.h"
+/Yu"C:/Users/orou0049/Documents/GitHub/FinalAssignment-Unreal/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/Platformer2DEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h"
+/Fp"C:/Users/orou0049/Documents/GitHub/FinalAssignment-Unreal/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/Platformer2DEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.pch"
+/Fo"C:/Users/orou0049/Documents/GitHub/FinalAssignment-Unreal/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/UnrealEditor/Development/Platformer2D/MushroomPickup.cpp.obj"
+/experimental:log "C:/Users/orou0049/Documents/GitHub/FinalAssignment-Unreal/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/UnrealEditor/Development/Platformer2D/MushroomPickup.cpp.sarif"
+/sourceDependencies "C:/Users/orou0049/Documents/GitHub/FinalAssignment-Unreal/FinalProject-StarterUnreal/Platformer2D/Intermediate/Build/Win64/x64/UnrealEditor/Development/Platformer2D/MushroomPickup.cpp.dep.json"
 /Zc:inline
 /nologo
 /Oi

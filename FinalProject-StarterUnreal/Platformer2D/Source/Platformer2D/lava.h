@@ -4,20 +4,32 @@
 
 #include "CoreMinimal.h"
 #include "GameFramework/Actor.h"
-#include "lava.generated.h"
+#include "Lava.generated.h"
 
 UCLASS()
-class PLATFORMER2D_API Alava : public AActor
+class PLATFORMER2D_API ALava : public AActor
 {
 	GENERATED_BODY()
 	
 public:	
 	// Sets default values for this actor's properties
-	Alava();
+	ALava();
+
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Components")
+	class UBoxComponent* BoxComponent;
+
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Components")
+	class UPaperFlipbookComponent* FlipbookComponent;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Flipbooks")
+	class UPaperFlipbook* DefaultFlipbook;
 
 protected:
 	// Called when the game starts or when spawned
 	virtual void BeginPlay() override;
+
+	//UFUNCTION()
+	//void OnOverlapBegan(UPrimitiveComponent* OverlapComponent, AActor* OtherActor, UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const FHitResult& SweepResult);
 
 public:	
 	// Called every frame

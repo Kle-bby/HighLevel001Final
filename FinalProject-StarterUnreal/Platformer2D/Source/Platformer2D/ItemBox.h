@@ -22,6 +22,7 @@ UENUM(BlueprintType)
 enum class EItemBoxContents : uint8
 {
 	Mushroom	UMETA(DisplayName = "Mushroom"),
+	OneUp		UMETA(DisplayName = "OneUp"),
 	Coin1		UMETA(DisplayName = "Coin1"),
 	Coin5		UMETA(DisplayName = "Coin5"),
 	Coin10		UMETA(DisplayName = "Coin10")
@@ -57,6 +58,9 @@ public:
 
 	UPROPERTY(EditAnyWhere, Category = "Templates")
 	TSubclassOf<class AMushroomPickup> MushroomPickupTemplate;
+
+	UPROPERTY(EditAnyWhere, Category = "Templates")
+	TSubclassOf<class AOneUpMushroomPickup> OneUpPickupTemplate;
 
 	UPROPERTY(EditAnyWhere, Category = "Templates")
 	TSubclassOf<class AItemBoxCoin> ItemBoxCoinTemplate;

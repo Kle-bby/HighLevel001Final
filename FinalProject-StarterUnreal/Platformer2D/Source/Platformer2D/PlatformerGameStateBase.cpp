@@ -10,7 +10,8 @@ APlatformerGameStateBase::APlatformerGameStateBase() :
 	DataAsset(nullptr),
 	TimeRemaining(0.0f),
 	BlackOverlayAlpha(0.0f),
-	IsGameOver(false)
+	IsGameOver(false),
+	IsGameWon(false)
 {
 }
 

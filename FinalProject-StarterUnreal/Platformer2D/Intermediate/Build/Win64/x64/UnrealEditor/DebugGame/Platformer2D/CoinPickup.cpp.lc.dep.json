@@ -1,0 +1,19 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\poll0128\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\source\\platformer2d\\coinpickup.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\poll0128\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\intermediate\\build\\win64\\x64\\platformer2deditor\\debuggame\\unrealed\\sharedpch.unrealed.project.nonoptimized.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\poll0128\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\intermediate\\build\\win64\\x64\\unrealeditor\\debuggame\\platformer2d\\definitions.platformer2d.h",
+            "c:\\users\\poll0128\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\source\\platformer2d\\coinpickup.h",
+            "c:\\users\\poll0128\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\source\\platformer2d\\pickup.h",
+            "c:\\users\\poll0128\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\intermediate\\build\\win64\\unrealeditor\\inc\\platformer2d\\uht\\pickup.generated.h",
+            "c:\\users\\poll0128\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\intermediate\\build\\win64\\unrealeditor\\inc\\platformer2d\\uht\\coinpickup.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\plugins\\2d\\paper2d\\source\\paper2d\\classes\\paperflipbookcomponent.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\plugins\\2d\\paper2d\\intermediate\\build\\win64\\unrealeditor\\inc\\paper2d\\uht\\paperflipbookcomponent.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

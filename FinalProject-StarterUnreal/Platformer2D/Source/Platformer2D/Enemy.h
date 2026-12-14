@@ -12,7 +12,10 @@ enum class EEnemyType : uint8
 {
 	Unknown			UMETA(DisplayName = "Unknown"),
 	PiranhaPlant	UMETA(DisplayName = "PiranhaPlant"),
-	Goomba			UMETA(DisplayName = "Goomba")
+	Goomba			UMETA(DisplayName = "Goomba"),
+	DryBones		UMETA(DisplayName = "DryBones"),
+	Thwomp			UMETA(DisplayName = "Thwomp"),
+	BoomBoom		UMETA(DisplayName = "BoomBoom")
 
 	// TODO: Add additional enemy types here
 };

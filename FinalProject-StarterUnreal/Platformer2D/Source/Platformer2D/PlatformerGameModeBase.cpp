@@ -318,6 +318,19 @@ void APlatformerGameModeBase::OnMarioTransformEnded()
 	}
 }
 
+void APlatformerGameModeBase::AddLife()
+{
+	AMarioCharacter* mario = GetWorld()->GetFirstPlayerController()->GetPawn<AMarioCharacter>();
+	if (mario != nullptr)
+	{
+		AMarioState* marioState = mario->GetPlayerState<AMarioState>();
+		if (marioState != nullptr)
+		{
+			marioState->Lives++;
+		}
+	}
+}
+
 void APlatformerGameModeBase::OnMarioDied()
 {
 }

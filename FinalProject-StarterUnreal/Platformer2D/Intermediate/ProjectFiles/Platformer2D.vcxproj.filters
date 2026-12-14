@@ -30,6 +30,12 @@
     <Filter Include="Source\Platformer2D">
       <UniqueIdentifier>{C744DEAE-C354-31F7-B591-AFBAE5608E33}</UniqueIdentifier>
     </Filter>
+    <ClCompile Include="..\..\Source\Platformer2D\BoomBoom.cpp">
+      <Filter>Source\Platformer2D</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Platformer2D\BoomBoom.h">
+      <Filter>Source\Platformer2D</Filter>
+    </ClInclude>
     <ClCompile Include="..\..\Source\Platformer2D\BreakableBlock.cpp">
       <Filter>Source\Platformer2D</Filter>
     </ClCompile>
@@ -72,6 +78,12 @@
     <ClInclude Include="..\..\Source\Platformer2D\Door.h">
       <Filter>Source\Platformer2D</Filter>
     </ClInclude>
+    <ClCompile Include="..\..\Source\Platformer2D\DryBones.cpp">
+      <Filter>Source\Platformer2D</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Platformer2D\DryBones.h">
+      <Filter>Source\Platformer2D</Filter>
+    </ClInclude>
     <ClCompile Include="..\..\Source\Platformer2D\Enemy.cpp">
       <Filter>Source\Platformer2D</Filter>
     </ClCompile>
@@ -108,10 +120,10 @@
     <ClInclude Include="..\..\Source\Platformer2D\ItemBoxCoin.h">
       <Filter>Source\Platformer2D</Filter>
     </ClInclude>
-    <ClCompile Include="..\..\Source\Platformer2D\lava.cpp">
+    <ClCompile Include="..\..\Source\Platformer2D\Lava.cpp">
       <Filter>Source\Platformer2D</Filter>
     </ClCompile>
-    <ClInclude Include="..\..\Source\Platformer2D\lava.h">
+    <ClInclude Include="..\..\Source\Platformer2D\Lava.h">
       <Filter>Source\Platformer2D</Filter>
     </ClInclude>
     <ClCompile Include="..\..\Source\Platformer2D\MarioCamera.cpp">
@@ -162,6 +174,12 @@
     <ClInclude Include="..\..\Source\Platformer2D\MushroomPickup.h">
       <Filter>Source\Platformer2D</Filter>
     </ClInclude>
+    <ClCompile Include="..\..\Source\Platformer2D\OneUpMushroomPickup.cpp">
+      <Filter>Source\Platformer2D</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Platformer2D\OneUpMushroomPickup.h">
+      <Filter>Source\Platformer2D</Filter>
+    </ClInclude>
     <ClCompile Include="..\..\Source\Platformer2D\Pickup.cpp">
       <Filter>Source\Platformer2D</Filter>
     </ClCompile>
@@ -201,16 +219,22 @@
     <ClInclude Include="..\..\Source\Platformer2D\PlatformerGameStateBase.h">
       <Filter>Source\Platformer2D</Filter>
     </ClInclude>
+    <ClCompile Include="..\..\Source\Platformer2D\QuestionBall.cpp">
+      <Filter>Source\Platformer2D</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Platformer2D\QuestionBall.h">
+      <Filter>Source\Platformer2D</Filter>
+    </ClInclude>
     <ClCompile Include="..\..\Source\Platformer2D\testy.cpp">
       <Filter>Source\Platformer2D</Filter>
     </ClCompile>
     <ClInclude Include="..\..\Source\Platformer2D\testy.h">
       <Filter>Source\Platformer2D</Filter>
     </ClInclude>
-    <ClCompile Include="..\..\Source\Platformer2D\Testy2.cpp">
+    <ClCompile Include="..\..\Source\Platformer2D\Thwomp.cpp">
       <Filter>Source\Platformer2D</Filter>
     </ClCompile>
-    <ClInclude Include="..\..\Source\Platformer2D\Testy2.h">
+    <ClInclude Include="..\..\Source\Platformer2D\Thwomp.h">
       <Filter>Source\Platformer2D</Filter>
     </ClInclude>
   </ItemGroup>

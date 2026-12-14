@@ -5,34 +5,37 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Platformer2D/lava.h"
+#include "Platformer2D/Lava.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
-void EmptyLinkFunctionForGeneratedCodelava() {}
+void EmptyLinkFunctionForGeneratedCodeLava() {}
 
 // ********** Begin Cross Module References ********************************************************
 ENGINE_API UClass* Z_Construct_UClass_AActor();
-PLATFORMER2D_API UClass* Z_Construct_UClass_Alava();
-PLATFORMER2D_API UClass* Z_Construct_UClass_Alava_NoRegister();
+ENGINE_API UClass* Z_Construct_UClass_UBoxComponent_NoRegister();
+PAPER2D_API UClass* Z_Construct_UClass_UPaperFlipbook_NoRegister();
+PAPER2D_API UClass* Z_Construct_UClass_UPaperFlipbookComponent_NoRegister();
+PLATFORMER2D_API UClass* Z_Construct_UClass_ALava();
+PLATFORMER2D_API UClass* Z_Construct_UClass_ALava_NoRegister();
 UPackage* Z_Construct_UPackage__Script_Platformer2D();
 // ********** End Cross Module References **********************************************************
 
-// ********** Begin Class Alava ********************************************************************
-void Alava::StaticRegisterNativesAlava()
+// ********** Begin Class ALava ********************************************************************
+void ALava::StaticRegisterNativesALava()
 {
 }
-FClassRegistrationInfo Z_Registration_Info_UClass_Alava;
-UClass* Alava::GetPrivateStaticClass()
+FClassRegistrationInfo Z_Registration_Info_UClass_ALava;
+UClass* ALava::GetPrivateStaticClass()
 {
-	using TClass = Alava;
-	if (!Z_Registration_Info_UClass_Alava.InnerSingleton)
+	using TClass = ALava;
+	if (!Z_Registration_Info_UClass_ALava.InnerSingleton)
 	{
 		GetPrivateStaticClassBody(
 			StaticPackage(),
-			TEXT("lava"),
-			Z_Registration_Info_UClass_Alava.InnerSingleton,
-			StaticRegisterNativesAlava,
+			TEXT("Lava"),
+			Z_Registration_Info_UClass_ALava.InnerSingleton,
+			StaticRegisterNativesALava,
 			sizeof(TClass),
 			alignof(TClass),
 			TClass::StaticClassFlags,
@@ -45,67 +48,94 @@ UClass* Alava::GetPrivateStaticClass()
 			&TClass::WithinClass::StaticClass
 		);
 	}
-	return Z_Registration_Info_UClass_Alava.InnerSingleton;
+	return Z_Registration_Info_UClass_ALava.InnerSingleton;
 }
-UClass* Z_Construct_UClass_Alava_NoRegister()
+UClass* Z_Construct_UClass_ALava_NoRegister()
 {
-	return Alava::GetPrivateStaticClass();
+	return ALava::GetPrivateStaticClass();
 }
-struct Z_Construct_UClass_Alava_Statics
+struct Z_Construct_UClass_ALava_Statics
 {
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[] = {
-		{ "IncludePath", "lava.h" },
-		{ "ModuleRelativePath", "lava.h" },
+		{ "IncludePath", "Lava.h" },
+		{ "ModuleRelativePath", "Lava.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_BoxComponent_MetaData[] = {
+		{ "Category", "Components" },
+		{ "EditInline", "true" },
+		{ "ModuleRelativePath", "Lava.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_FlipbookComponent_MetaData[] = {
+		{ "Category", "Components" },
+		{ "EditInline", "true" },
+		{ "ModuleRelativePath", "Lava.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_DefaultFlipbook_MetaData[] = {
+		{ "Category", "Flipbooks" },
+		{ "ModuleRelativePath", "Lava.h" },
 	};
 #endif // WITH_METADATA
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_BoxComponent;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_FlipbookComponent;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_DefaultFlipbook;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
-		TCppClassTypeTraits<Alava>::IsAbstract,
+		TCppClassTypeTraits<ALava>::IsAbstract,
 	};
 	static const UECodeGen_Private::FClassParams ClassParams;
 };
-UObject* (*const Z_Construct_UClass_Alava_Statics::DependentSingletons[])() = {
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ALava_Statics::NewProp_BoxComponent = { "BoxComponent", nullptr, (EPropertyFlags)0x00100000000a001d, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ALava, BoxComponent), Z_Construct_UClass_UBoxComponent_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_BoxComponent_MetaData), NewProp_BoxComponent_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ALava_Statics::NewProp_FlipbookComponent = { "FlipbookComponent", nullptr, (EPropertyFlags)0x00100000000a001d, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ALava, FlipbookComponent), Z_Construct_UClass_UPaperFlipbookComponent_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_FlipbookComponent_MetaData), NewProp_FlipbookComponent_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ALava_Statics::NewProp_DefaultFlipbook = { "DefaultFlipbook", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ALava, DefaultFlipbook), Z_Construct_UClass_UPaperFlipbook_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_DefaultFlipbook_MetaData), NewProp_DefaultFlipbook_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_ALava_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ALava_Statics::NewProp_BoxComponent,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ALava_Statics::NewProp_FlipbookComponent,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ALava_Statics::NewProp_DefaultFlipbook,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_ALava_Statics::PropPointers) < 2048);
+UObject* (*const Z_Construct_UClass_ALava_Statics::DependentSingletons[])() = {
 	(UObject* (*)())Z_Construct_UClass_AActor,
 	(UObject* (*)())Z_Construct_UPackage__Script_Platformer2D,
 };
-static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_Alava_Statics::DependentSingletons) < 16);
-const UECodeGen_Private::FClassParams Z_Construct_UClass_Alava_Statics::ClassParams = {
-	&Alava::StaticClass,
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_ALava_Statics::DependentSingletons) < 16);
+const UECodeGen_Private::FClassParams Z_Construct_UClass_ALava_Statics::ClassParams = {
+	&ALava::StaticClass,
 	"Engine",
 	&StaticCppClassTypeInfo,
 	DependentSingletons,
 	nullptr,
-	nullptr,
+	Z_Construct_UClass_ALava_Statics::PropPointers,
 	nullptr,
 	UE_ARRAY_COUNT(DependentSingletons),
 	0,
-	0,
+	UE_ARRAY_COUNT(Z_Construct_UClass_ALava_Statics::PropPointers),
 	0,
 	0x009001A4u,
-	METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_Alava_Statics::Class_MetaDataParams), Z_Construct_UClass_Alava_Statics::Class_MetaDataParams)
+	METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_ALava_Statics::Class_MetaDataParams), Z_Construct_UClass_ALava_Statics::Class_MetaDataParams)
 };
-UClass* Z_Construct_UClass_Alava()
+UClass* Z_Construct_UClass_ALava()
 {
-	if (!Z_Registration_Info_UClass_Alava.OuterSingleton)
+	if (!Z_Registration_Info_UClass_ALava.OuterSingleton)
 	{
-		UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_Alava.OuterSingleton, Z_Construct_UClass_Alava_Statics::ClassParams);
+		UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_ALava.OuterSingleton, Z_Construct_UClass_ALava_Statics::ClassParams);
 	}
-	return Z_Registration_Info_UClass_Alava.OuterSingleton;
+	return Z_Registration_Info_UClass_ALava.OuterSingleton;
 }
-DEFINE_VTABLE_PTR_HELPER_CTOR(Alava);
-Alava::~Alava() {}
-// ********** End Class Alava **********************************************************************
+DEFINE_VTABLE_PTR_HELPER_CTOR(ALava);
+ALava::~ALava() {}
+// ********** End Class ALava **********************************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_lava_h__Script_Platformer2D_Statics
+struct Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Lava_h__Script_Platformer2D_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_Alava, Alava::StaticClass, TEXT("Alava"), &Z_Registration_Info_UClass_Alava, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(Alava), 2584851256U) },
+		{ Z_Construct_UClass_ALava, ALava::StaticClass, TEXT("ALava"), &Z_Registration_Info_UClass_ALava, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ALava), 2080855416U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_lava_h__Script_Platformer2D_3359815787(TEXT("/Script/Platformer2D"),
-	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_lava_h__Script_Platformer2D_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_lava_h__Script_Platformer2D_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Lava_h__Script_Platformer2D_687459524(TEXT("/Script/Platformer2D"),
+	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Lava_h__Script_Platformer2D_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Lava_h__Script_Platformer2D_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
 // ********** End Registration *********************************************************************

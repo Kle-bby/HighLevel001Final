@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\poll0128\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\source\\platformer2d\\platformer2d.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\poll0128\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\intermediate\\build\\win64\\x64\\platformer2deditor\\debuggame\\unrealed\\sharedpch.unrealed.project.nonoptimized.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\poll0128\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\intermediate\\build\\win64\\x64\\unrealeditor\\debuggame\\platformer2d\\definitions.platformer2d.h",
+            "c:\\users\\poll0128\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\source\\platformer2d\\platformer2d.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

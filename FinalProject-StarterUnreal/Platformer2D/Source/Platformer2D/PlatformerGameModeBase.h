@@ -37,6 +37,9 @@ public:
 	UPROPERTY(EditAnywhere, Category = "Templates")
 	TSubclassOf<class ADeadMario> DeadMarioTemplate;
 
+	UPROPERTY(EditAnywhere, Category = "Templates")
+	TSubclassOf<class ADeadMario> GameOverTemplate;
+
 	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Templates")
 	TSubclassOf<class AMarioTransform> MarioTransformTemplate;
 
@@ -60,6 +63,8 @@ public:
 
 	void SpawnMarioTransform(FVector location, EMarioForm oldForm, EMarioForm newForm, EMarioDirection direction);
 	void OnMarioTransformEnded();
+
+	void AddLife();
 
 protected:
 	void OnMarioDied();

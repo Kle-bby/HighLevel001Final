@@ -38,4 +38,35 @@ public:
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Goomba")
 	float GoombaSquishedDuration = 0.6f;
+
+
+	// Dry Bones Constants
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "DryBones")
+	float DryBonesCrumbledDuration = 3.25;
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "DryBones")
+	float DryBonesUnCrumbledDuration = 0.75;
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "DryBones")
+	float DryBonesCrumblingDuration = 0.75;
+
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "DryBones")
+	float DryBonesWalkSpeed = 90;
+
+
+	// Thwomp settings
+	UPROPERTY(EditAnywhere, Category = "Thwomp")
+	float ThwompCrushSpeed = 200.0f;
+
+	UPROPERTY(EditAnywhere, Category = "Thwomp")
+	float ThwompAnimationDuration = 0.75f;
+
+	UPROPERTY(EditAnywhere, Category = "Thwomp")
+	float ThwompActiveDuration = 1.0f;
+
+	UPROPERTY(EditAnywhere, Category = "Thwomp")
+	float ThwompSittingDuration = 1.0f;
+
+	UPROPERTY(EditAnywhere, Category = "Thwomp")
+	float ThwompShakingDuration = 0.7f;
 };

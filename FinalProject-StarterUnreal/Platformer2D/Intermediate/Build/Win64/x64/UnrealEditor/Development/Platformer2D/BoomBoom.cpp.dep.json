@@ -1,0 +1,17 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\orou0049\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\source\\platformer2d\\boomboom.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\orou0049\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\intermediate\\build\\win64\\x64\\platformer2deditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\orou0049\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\platformer2d\\definitions.platformer2d.h",
+            "c:\\users\\orou0049\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\source\\platformer2d\\boomboom.h",
+            "c:\\users\\orou0049\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\source\\platformer2d\\enemy.h",
+            "c:\\users\\orou0049\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\intermediate\\build\\win64\\unrealeditor\\inc\\platformer2d\\uht\\enemy.generated.h",
+            "c:\\users\\orou0049\\documents\\github\\finalassignment-unreal\\finalproject-starterunreal\\platformer2d\\intermediate\\build\\win64\\unrealeditor\\inc\\platformer2d\\uht\\boomboom.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

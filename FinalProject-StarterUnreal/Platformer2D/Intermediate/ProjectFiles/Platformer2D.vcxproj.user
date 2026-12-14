@@ -12,6 +12,7 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugGame_Editor|x64'">
     <LocalDebuggerCommandArguments>"$(SolutionDir)Platformer2D.uproject" -skipcompile</LocalDebuggerCommandArguments>
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerCommandArgumentsHistory>"C:\Users\poll0128\Documents\GitHub\FinalAssignment-Unreal\FinalProject-StarterUnreal\Platformer2D\Platformer2D.uproject" -skipcompile|</LocalDebuggerCommandArgumentsHistory>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_DebugGame_Editor|x64'">
     <RemoteDebuggerCommandArguments>"$(SolutionDir)Platformer2D.uproject" -skipcompile</RemoteDebuggerCommandArguments>
@@ -33,7 +34,7 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Development_Editor|x64'">
     <LocalDebuggerCommandArguments>"$(SolutionDir)Platformer2D.uproject" -skipcompile</LocalDebuggerCommandArguments>
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
-    <LocalDebuggerCommandArgumentsHistory>"C:\Users\orou0049\Downloads\FinalProject-StarterUnreal\Platformer2D\Platformer2D.uproject" -skipcompile|"C:\Users\orou0049\Documents\GitHub\HighLevel001Final\FinalProject-StarterUnreal\Platformer2D\Platformer2D.uproject" -skipcompile|</LocalDebuggerCommandArgumentsHistory>
+    <LocalDebuggerCommandArgumentsHistory>"C:\Users\poll0128\Documents\GitHub\FinalAssignment-Unreal\FinalProject-StarterUnreal\Platformer2D\Platformer2D.uproject" -skipcompile|"C:\Users\orou0049\Documents\GitHub\FinalAssignment-Unreal\FinalProject-StarterUnreal\Platformer2D\Platformer2D.uproject" -skipcompile|"C:\Users\orou0049\Documents\GitHub\HighLevel001Final\FinalProject-StarterUnreal\Platformer2D\Platformer2D.uproject" -skipcompile|</LocalDebuggerCommandArgumentsHistory>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_Development_Editor|x64'">
     <RemoteDebuggerCommandArguments>"$(SolutionDir)Platformer2D.uproject" -skipcompile</RemoteDebuggerCommandArguments>
