@@ -15,6 +15,7 @@
 			"Goomba.gen.cpp.obj",
 			"ItemBox.gen.cpp.obj",
 			"ItemBoxCoin.gen.cpp.obj",
+			"lava.gen.cpp.obj",
 			"MarioCamera.gen.cpp.obj",
 			"MarioCharacter.gen.cpp.obj",
 			"MarioController.gen.cpp.obj",
@@ -29,6 +30,8 @@
 			"Platformer2D.init.gen.cpp.obj",
 			"PlatformerGameModeBase.gen.cpp.obj",
 			"PlatformerGameStateBase.gen.cpp.obj",
+			"testy.gen.cpp.obj",
+			"Testy2.gen.cpp.obj",
 			"PerModuleInline.gen.cpp.obj",
 			"BreakableBlock.cpp.obj",
 			"BreakableBlockBit.cpp.obj",
@@ -43,6 +46,7 @@
 			"Goomba.cpp.obj",
 			"ItemBox.cpp.obj",
 			"ItemBoxCoin.cpp.obj",
+			"lava.cpp.obj",
 			"MarioCamera.cpp.obj",
 			"MarioCharacter.cpp.obj",
 			"MarioController.cpp.obj",
@@ -56,7 +60,9 @@
 			"PiranhaPlant.cpp.obj",
 			"Platformer2D.cpp.obj",
 			"PlatformerGameModeBase.cpp.obj",
-			"PlatformerGameStateBase.cpp.obj"
+			"PlatformerGameStateBase.cpp.obj",
+			"testy.cpp.obj",
+			"Testy2.cpp.obj"
 		]
 	}
 }

@@ -19,7 +19,7 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 // ********** Begin Class APlatformerGameStateBase *************************************************
 PLATFORMER2D_API UClass* Z_Construct_UClass_APlatformerGameStateBase_NoRegister();
 
-#define FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameStateBase_h_15_INCLASS_NO_PURE_DECLS \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameStateBase_h_15_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesAPlatformerGameStateBase(); \
 	friend struct Z_Construct_UClass_APlatformerGameStateBase_Statics; \
@@ -30,7 +30,7 @@ public: \
 	DECLARE_SERIALIZER(APlatformerGameStateBase)
 
 
-#define FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameStateBase_h_15_ENHANCED_CONSTRUCTORS \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameStateBase_h_15_ENHANCED_CONSTRUCTORS \
 	/** Deleted move- and copy-constructors, should never be used */ \
 	APlatformerGameStateBase(APlatformerGameStateBase&&) = delete; \
 	APlatformerGameStateBase(const APlatformerGameStateBase&) = delete; \
@@ -40,12 +40,12 @@ public: \
 	NO_API virtual ~APlatformerGameStateBase();
 
 
-#define FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameStateBase_h_12_PROLOG
-#define FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameStateBase_h_15_GENERATED_BODY \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameStateBase_h_12_PROLOG
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameStateBase_h_15_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameStateBase_h_15_INCLASS_NO_PURE_DECLS \
-	FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameStateBase_h_15_ENHANCED_CONSTRUCTORS \
+	FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameStateBase_h_15_INCLASS_NO_PURE_DECLS \
+	FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameStateBase_h_15_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -55,6 +55,6 @@ class APlatformerGameStateBase;
 // ********** End Class APlatformerGameStateBase ***************************************************
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameStateBase_h
+#define CURRENT_FILE_ID FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_PlatformerGameStateBase_h
 
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

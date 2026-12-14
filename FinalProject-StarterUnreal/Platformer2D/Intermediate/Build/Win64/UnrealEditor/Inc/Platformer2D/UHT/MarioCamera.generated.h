@@ -19,7 +19,7 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 // ********** Begin Class AMarioCamera *************************************************************
 PLATFORMER2D_API UClass* Z_Construct_UClass_AMarioCamera_NoRegister();
 
-#define FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_MarioCamera_h_30_INCLASS_NO_PURE_DECLS \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_MarioCamera_h_30_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesAMarioCamera(); \
 	friend struct Z_Construct_UClass_AMarioCamera_Statics; \
@@ -30,7 +30,7 @@ public: \
 	DECLARE_SERIALIZER(AMarioCamera)
 
 
-#define FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_MarioCamera_h_30_ENHANCED_CONSTRUCTORS \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_MarioCamera_h_30_ENHANCED_CONSTRUCTORS \
 	/** Deleted move- and copy-constructors, should never be used */ \
 	AMarioCamera(AMarioCamera&&) = delete; \
 	AMarioCamera(const AMarioCamera&) = delete; \
@@ -40,12 +40,12 @@ public: \
 	NO_API virtual ~AMarioCamera();
 
 
-#define FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_MarioCamera_h_27_PROLOG
-#define FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_MarioCamera_h_30_GENERATED_BODY \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_MarioCamera_h_27_PROLOG
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_MarioCamera_h_30_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_MarioCamera_h_30_INCLASS_NO_PURE_DECLS \
-	FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_MarioCamera_h_30_ENHANCED_CONSTRUCTORS \
+	FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_MarioCamera_h_30_INCLASS_NO_PURE_DECLS \
+	FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_MarioCamera_h_30_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -55,7 +55,7 @@ class AMarioCamera;
 // ********** End Class AMarioCamera ***************************************************************
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_MarioCamera_h
+#define CURRENT_FILE_ID FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_MarioCamera_h
 
 // ********** Begin Enum ECameraShakeSize **********************************************************
 #define FOREACH_ENUM_ECAMERASHAKESIZE(op) \

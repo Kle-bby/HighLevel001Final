@@ -19,7 +19,7 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 // ********** Begin Class ADoor ********************************************************************
 PLATFORMER2D_API UClass* Z_Construct_UClass_ADoor_NoRegister();
 
-#define FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h_21_INCLASS_NO_PURE_DECLS \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h_21_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesADoor(); \
 	friend struct Z_Construct_UClass_ADoor_Statics; \
@@ -30,7 +30,7 @@ public: \
 	DECLARE_SERIALIZER(ADoor)
 
 
-#define FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h_21_ENHANCED_CONSTRUCTORS \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h_21_ENHANCED_CONSTRUCTORS \
 	/** Deleted move- and copy-constructors, should never be used */ \
 	ADoor(ADoor&&) = delete; \
 	ADoor(const ADoor&) = delete; \
@@ -40,12 +40,12 @@ public: \
 	NO_API virtual ~ADoor();
 
 
-#define FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h_18_PROLOG
-#define FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h_21_GENERATED_BODY \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h_18_PROLOG
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h_21_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h_21_INCLASS_NO_PURE_DECLS \
-	FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h_21_ENHANCED_CONSTRUCTORS \
+	FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h_21_INCLASS_NO_PURE_DECLS \
+	FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h_21_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -55,7 +55,7 @@ class ADoor;
 // ********** End Class ADoor **********************************************************************
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_Users_orou0049_Downloads_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h
+#define CURRENT_FILE_ID FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h
 
 // ********** Begin Enum EDoorType *****************************************************************
 #define FOREACH_ENUM_EDOORTYPE(op) \
