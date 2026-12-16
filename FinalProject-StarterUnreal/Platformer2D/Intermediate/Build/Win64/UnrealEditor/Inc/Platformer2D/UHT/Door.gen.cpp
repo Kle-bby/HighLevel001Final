@@ -186,7 +186,7 @@ ADoor::~ADoor() {}
 // ********** End Class ADoor **********************************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h__Script_Platformer2D_Statics
+struct Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h__Script_Platformer2D_Statics
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
 		{ EDoorType_StaticEnum, TEXT("EDoorType"), &Z_Registration_Info_UEnum_EDoorType, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 1092611030U) },
@@ -195,10 +195,10 @@ struct Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment
 		{ Z_Construct_UClass_ADoor, ADoor::StaticClass, TEXT("ADoor"), &Z_Registration_Info_UClass_ADoor, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ADoor), 3473186736U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h__Script_Platformer2D_3395595485(TEXT("/Script/Platformer2D"),
-	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h__Script_Platformer2D_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h__Script_Platformer2D_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h__Script_Platformer2D_3395595485(TEXT("/Script/Platformer2D"),
+	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h__Script_Platformer2D_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h__Script_Platformer2D_Statics::ClassInfo),
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h__Script_Platformer2D_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h__Script_Platformer2D_Statics::EnumInfo));
+	Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h__Script_Platformer2D_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Door_h__Script_Platformer2D_Statics::EnumInfo));
 // ********** End Registration *********************************************************************
 
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

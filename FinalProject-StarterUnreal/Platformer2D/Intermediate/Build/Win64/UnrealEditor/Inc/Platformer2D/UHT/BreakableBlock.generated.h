@@ -21,13 +21,13 @@ class UPrimitiveComponent;
 struct FHitResult;
 
 // ********** Begin Class ABreakableBlock **********************************************************
-#define FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_26_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_26_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execOnHit);
 
 
 PLATFORMER2D_API UClass* Z_Construct_UClass_ABreakableBlock_NoRegister();
 
-#define FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_26_INCLASS_NO_PURE_DECLS \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_26_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesABreakableBlock(); \
 	friend struct Z_Construct_UClass_ABreakableBlock_Statics; \
@@ -38,7 +38,7 @@ public: \
 	DECLARE_SERIALIZER(ABreakableBlock)
 
 
-#define FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_26_ENHANCED_CONSTRUCTORS \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_26_ENHANCED_CONSTRUCTORS \
 	/** Deleted move- and copy-constructors, should never be used */ \
 	ABreakableBlock(ABreakableBlock&&) = delete; \
 	ABreakableBlock(const ABreakableBlock&) = delete; \
@@ -48,13 +48,13 @@ public: \
 	NO_API virtual ~ABreakableBlock();
 
 
-#define FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_23_PROLOG
-#define FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_26_GENERATED_BODY \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_23_PROLOG
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_26_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_26_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_26_INCLASS_NO_PURE_DECLS \
-	FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_26_ENHANCED_CONSTRUCTORS \
+	FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_26_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_26_INCLASS_NO_PURE_DECLS \
+	FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h_26_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -64,7 +64,7 @@ class ABreakableBlock;
 // ********** End Class ABreakableBlock ************************************************************
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h
+#define CURRENT_FILE_ID FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_BreakableBlock_h
 
 // ********** Begin Enum EBreakableBlockState ******************************************************
 #define FOREACH_ENUM_EBREAKABLEBLOCKSTATE(op) \

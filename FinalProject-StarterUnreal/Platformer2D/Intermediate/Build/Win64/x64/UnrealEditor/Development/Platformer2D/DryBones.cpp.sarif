@@ -10,13 +10,13 @@
                         "text": "data member 'ADryBones::UnCrumbleDuration' will be initialized after data member 'ADryBones::CrumbledDuration'"
                     },
                     "analysisTarget": {
-                        "uri": "file:///C:/Users/orou0049/Documents/GitHub/FinalAssignment-Unreal/FinalProject-StarterUnreal/Platformer2D/Source/Platformer2D/DryBones.cpp"
+                        "uri": "file:///C:/Users/orou0049/Documents/GitHub/HighLevel001Final/FinalProject-StarterUnreal/Platformer2D/Source/Platformer2D/DryBones.cpp"
                     },
                     "locations": [
                         {
                             "physicalLocation": {
                                 "artifactLocation": {
-                                    "uri": "file:///C:/Users/orou0049/Documents/GitHub/FinalAssignment-Unreal/FinalProject-StarterUnreal/Platformer2D/Source/Platformer2D/DryBones.cpp"
+                                    "uri": "file:///C:/Users/orou0049/Documents/GitHub/HighLevel001Final/FinalProject-StarterUnreal/Platformer2D/Source/Platformer2D/DryBones.cpp"
                                 },
                                 "region": {
                                     "startLine": 19,

@@ -11,7 +11,6 @@
 AThwomp::AThwomp() :
 	State(EThwompState::Unknown),
 	HidingLocation(),
-	//ActiveLocation(),
 	HoldTimer(0.0f),
 	AnimationTimer(0.0f)
 {
@@ -29,11 +28,9 @@ void AThwomp::BeginPlay()
 {
 	Super::BeginPlay();
 
-	// Capture the starting location (hiding) and from that calculate the active (on-screen) location
 	if (DataAsset != nullptr)
 	{
 		HidingLocation = GetActorLocation();
-		//ActiveLocation = HidingLocation + FVector(0.0f, -0.0f, DataAsset->ThwompOffsetZ);
 		ActivateCrushLocations[0] = HidingLocation + FVector(-96.0f, -0.0f, 0.0f);
 		ActivateCrushLocations[1] = HidingLocation + FVector(96.0f, -0.0f, 0.0f);
 	}
@@ -50,8 +47,6 @@ void AThwomp::Tick(float DeltaTime)
 
 		if (State == EThwompState::Hiding)
 		{
-
-			//if mario is underneath go into shaking
 			AMarioCharacter* mario = GetWorld()->GetFirstPlayerController()->GetPawn<AMarioCharacter>();
 			FVector marioLocation = mario->GetActorLocation();
 	
@@ -64,7 +59,6 @@ void AThwomp::Tick(float DeltaTime)
 		}
 		else if (State == EThwompState::Shaking)
 		{
-			//shake for a few seconds and then go down
 			HoldTimer -= DeltaTime;
 
 			if (HoldTimer <= 0.0f)
@@ -76,19 +70,15 @@ void AThwomp::Tick(float DeltaTime)
 		}
 		else if (State == EThwompState::AnimatingDown)
 		{
-			// while animating down checks if it collides with world and will then set to sitting
-			AnimationTimer += DeltaTime; // add on deltatime to know how long the timer should be to go back up
+			AnimationTimer += DeltaTime; 
 		}
 		else if (State == EThwompState::Sitting)
 		{
-			//CrushedLocation.Z + 80.0f;
-			//sit for a few seconds and then go up
 			HoldTimer -= DeltaTime;
 
 			if (HoldTimer <= 0.0f)
 			{
 				CrushedLocation = GetActorLocation();
-				//SetActorLocation(CrushedLocation);
 				HoldTimer = 0.0f;
 				SetState(EThwompState::AnimatingUp);
 			}
@@ -134,26 +124,21 @@ void AThwomp::SetState(EThwompState state)
 		}
 		else if (State == EThwompState::AnimatingUp)
 		{
-			//BoxComponent->SetSimulatePhysics(true);
-			//BoxComponent->AddImpulse(FVector(0.0f, 0.0f, 1500.0f));
 			AnimationTimer = DataAsset->ThwompAnimationDuration;
 		}
 		else if (State == EThwompState::Shaking)
 		{
-			//SetActorLocation(ActiveLocation);
 			HoldTimer = DataAsset->ThwompShakingDuration;
 		}
 		else if (State == EThwompState::Sitting)
 		{
-			//SetActorLocation(ActiveLocation);
 			BoxComponent->SetSimulatePhysics(false);
 			HoldTimer = DataAsset->ThwompSittingDuration;
 		}
 		else if (State == EThwompState::AnimatingDown)
 		{
-			//AnimationTimer = DataAsset->ThwompAnimationDuration;
 			BoxComponent->SetSimulatePhysics(true);
-			BoxComponent->AddImpulse(FVector(0.0f, 0.0f, -15000.0f));
+			BoxComponent->AddImpulse(FVector(0.0f, 0.0f, -25000.0f));
 		}
 	}
 }
@@ -164,8 +149,6 @@ void AThwomp::OnHit(UPrimitiveComponent* HitComponent, AActor* OtherActor, UPrim
 	{
 		if (Hit.Normal.Z >= 0.7f)
 		{
-			//Velocity.Z = DataAsset->ThwompCrushSpeed;
-
 			SetState(EThwompState::Sitting);
 		}
 	}
@@ -183,9 +166,7 @@ void AThwomp::OnHit(UPrimitiveComponent* HitComponent, AActor* OtherActor, UPrim
 			SetState(EThwompState::Sitting);
 		}
 		else if (Hit.Normal.Z <= -0.7f)
-		{
-
-		}
+		{}
 	}
 }
 

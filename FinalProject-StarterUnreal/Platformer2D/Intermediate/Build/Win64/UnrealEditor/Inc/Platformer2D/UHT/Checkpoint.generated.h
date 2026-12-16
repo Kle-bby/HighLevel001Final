@@ -21,14 +21,14 @@ class UPrimitiveComponent;
 struct FHitResult;
 
 // ********** Begin Class ACheckpoint **************************************************************
-#define FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_22_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_22_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execOnFlipbookFinished); \
 	DECLARE_FUNCTION(execOnOverlapBegan);
 
 
 PLATFORMER2D_API UClass* Z_Construct_UClass_ACheckpoint_NoRegister();
 
-#define FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_22_INCLASS_NO_PURE_DECLS \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_22_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesACheckpoint(); \
 	friend struct Z_Construct_UClass_ACheckpoint_Statics; \
@@ -39,7 +39,7 @@ public: \
 	DECLARE_SERIALIZER(ACheckpoint)
 
 
-#define FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_22_ENHANCED_CONSTRUCTORS \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_22_ENHANCED_CONSTRUCTORS \
 	/** Deleted move- and copy-constructors, should never be used */ \
 	ACheckpoint(ACheckpoint&&) = delete; \
 	ACheckpoint(const ACheckpoint&) = delete; \
@@ -49,13 +49,13 @@ public: \
 	NO_API virtual ~ACheckpoint();
 
 
-#define FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_19_PROLOG
-#define FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_22_GENERATED_BODY \
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_19_PROLOG
+#define FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_22_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_22_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_22_INCLASS_NO_PURE_DECLS \
-	FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_22_ENHANCED_CONSTRUCTORS \
+	FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_22_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_22_INCLASS_NO_PURE_DECLS \
+	FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h_22_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -65,7 +65,7 @@ class ACheckpoint;
 // ********** End Class ACheckpoint ****************************************************************
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_Users_orou0049_Documents_GitHub_FinalAssignment_Unreal_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h
+#define CURRENT_FILE_ID FID_Users_orou0049_Documents_GitHub_HighLevel001Final_FinalProject_StarterUnreal_Platformer2D_Source_Platformer2D_Checkpoint_h
 
 // ********** Begin Enum ECheckpointState **********************************************************
 #define FOREACH_ENUM_ECHECKPOINTSTATE(op) \
